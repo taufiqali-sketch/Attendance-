@@ -1,0 +1,6 @@
+{
+  "name": "Employee Attendance Management System",
+  "description": "Online employee attendance tracking with Operator Kiosk, HR Portal, live reports, employee master database, leave management, and shift settings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
